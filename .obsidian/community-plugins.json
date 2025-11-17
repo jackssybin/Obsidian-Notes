@@ -8,5 +8,6 @@
   "homepage",
   "obsidian-local-rest-api",
   "obsidian-git",
-  "github-copilot"
+  "github-copilot",
+  "github-sync"
 ]
